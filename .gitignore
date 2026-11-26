@@ -1,0 +1,18 @@
+# Secrets
+garmin_key.txt
+*.key
+.env
+*token*.json
+
+# Your health and training data, and everything built from it. None of it belongs in git.
+training_data/
+garmin-web/
+
+# The made-up athlete is generated, not stored: python3 -I sample/make_sample_data.py
+sample/data/
+
+# Local tools
+.venv*/
+.claude/
+__pycache__/
+.DS_Store
