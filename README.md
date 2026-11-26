@@ -1,6 +1,6 @@
 # Signals of a Triathlete
 
-A training dashboard that puts my Garmin data on one site, built while training for a half-distance triathlon. I built it with Claude Code. I wanted all the graphs in one place, and the apps I tried were not enough for me.
+A training dashboard that puts my Garmin data on one site, built while training for a half-distance triathlon. I wanted all the graphs in one place, and the apps I tried were not enough for me.
 
 This public copy runs on a made-up athlete. Every number you see in it is generated.
 
