@@ -1,0 +1,8 @@
+# Serves the built dashboard on this computer only. Build first: python3 -I build_local_dashboard.py
+services:
+  signals:
+    image: nginx:1.27-alpine
+    ports:
+      - "127.0.0.1:8092:80"     # this computer only
+    volumes:
+      - ./garmin-web:/usr/share/nginx/html:ro
